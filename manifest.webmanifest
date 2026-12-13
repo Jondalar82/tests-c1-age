@@ -1,0 +1,19 @@
+{
+  "name": "Tests C1 AGE · Administrativo del Estado",
+  "short_name": "Tests C1 AGE",
+  "description": "Tests y supuestos prácticos para el Cuerpo General Administrativo de la AGE (C1, ingreso libre).",
+  "lang": "es",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0b3d66",
+  "theme_color": "#0b3d66",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

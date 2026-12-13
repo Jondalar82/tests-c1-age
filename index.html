@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tests C1 AGE · Administrativo del Estado</title>
+<meta name="description" content="Tests y supuestos prácticos para el Cuerpo General Administrativo de la Administración del Estado (C1, ingreso libre). Banco de preguntas por temas, simulacros oficiales y temario 2026.">
+<meta name="theme-color" content="#0b3d66">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tests C1 AGE">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="btn-home" class="brand" type="button" aria-label="Ir al inicio">
+    <span class="brand-mark" aria-hidden="true">C1</span>
+    <span class="brand-text">Tests C1 AGE<small>Administrativo del Estado</small></span>
+  </button>
+  <button id="btn-install" class="btn btn-ghost hidden" type="button">Instalar app</button>
+</header>
+
+<main id="app" class="app" aria-live="polite">
+  <div class="loading"><div class="spinner" aria-hidden="true"></div><p>Cargando banco de preguntas…</p></div>
+</main>
+
+<nav class="tabbar" aria-label="Navegación principal">
+  <button type="button" data-view="inicio" class="tab active"><span aria-hidden="true">⌂</span>Inicio</button>
+  <button type="button" data-view="practicar" class="tab"><span aria-hidden="true">✎</span>Practicar</button>
+  <button type="button" data-view="simulacro" class="tab"><span aria-hidden="true">⏱</span>Simulacro</button>
+  <button type="button" data-view="temario" class="tab"><span aria-hidden="true">☰</span>Temario</button>
+  <button type="button" data-view="stats" class="tab"><span aria-hidden="true">▦</span>Progreso</button>
+</nav>
+
+<template id="tpl-error">
+  <section class="card error-card">
+    <h2>No se ha podido cargar la aplicación</h2>
+    <p>Comprueba tu conexión y vuelve a intentarlo. Si ya la habías abierto antes, debería funcionar sin conexión.</p>
+    <button class="btn btn-primary" type="button" onclick="location.reload()">Reintentar</button>
+  </section>
+</template>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
